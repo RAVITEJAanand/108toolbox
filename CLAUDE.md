@@ -909,6 +909,21 @@ guides. One inspection showed "Sitemaps: Temporary processing error"; the
 live sitemap was valid (127 URLs, no duplicates), so that was Google's
 side. Next look: Pages and Performance in mid-December.
 
+**17 Dec 2026, the mid-December check.** Indexing is healthy: 120 indexed,
+10 not (3 of them the harmless redirect/canonical rows), "Crawled - not
+indexed" down from 9 to 3. No manual action, no security issue. But the
+visibility has gone: impressions peaked on 30 Sep (849 in one day) and in
+early October (Google trying a new site), faded through October, and have
+been close to zero since 27 Oct; the last 28 days had 0 clicks and 47
+impressions. The Links report shows **0 external links**: no other website
+links to 108toolbox.in. That is the bottleneck now, not the code or the
+content. A site nobody links to and nobody visits ranks nowhere, and AdSense
+reads it as no user interest. Do not ask AdSense for a review in this state;
+it would be refused a third time. What moves it is outside the repository:
+real people sharing real tools where they are needed (owner's job), and
+content in a language with less competition, such as Telugu (proposed to the
+owner on 17 Dec 2026, not yet agreed).
+
 What was done on 5-22 Oct 2026: `tools.html` got a plain A-Z list of every
 tool (check 4o) because the grids are drawn by JavaScript and Google had
 "Discovered - currently not indexed" on 49 pages with "no referring page";
